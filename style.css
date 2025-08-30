@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    /* max-width: 400px; */
+    padding: 40px 20px 20px;
+    height: 100vh;
+    background: url('asset/grayscale-watercolor-leaf-background-beautiful-floral-illustration.jpg') no-repeat top center/cover;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start; /* supaya konten mulai dari atas */
+    padding-top: 80px; /* dorong isi ke bawah secukupnya */
+}
+
+.judul {
+    text-align: center;
+    font-family: 'Serif', sans-serif;
+    margin-bottom: 30px; /* kurangi biar konten atas tidak terlalu turun */
+}
+
+.judul-atas {
+    font-size: 14px;
+    color: #A1ACB3;
+    margin: 0;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+
+.and {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #6D8997;
+    letter-spacing: 10px;
+}
+
+.nama {
+    font-size: 32px;
+    margin: 5px 0;
+    font-weight: bold;
+    color: #6D8997;
+    font-family: 'Georgia', serif;
+}
+
+.dear-section {
+    text-align: center;
+    margin-top: 100px; /* dorong lebih ke bawah */
+    font-family: 'Sans-serif';
+    font-size: 14px;
+}
+
+.dear-text {
+    font-size: 14px;
+    color: #A1ACB3;
+    margin: 0;
+}
+
+.dear-sub {
+    font-size: 13px;
+    color: #A1ACB3;
+    margin: 0;
+}
+
+.dear-tamu {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 4px;
+    color: #6D8997;
+    text-transform: uppercase;
+}
+
+.container-btn {
+    margin-top: 40px; /* biar tombol lebih ke bawah */
+}
+
+.btn {
+    padding: 12px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    background-color: #6D8997;
+    color: white;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    margin-top: 25px;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
